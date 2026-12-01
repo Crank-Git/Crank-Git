@@ -2,6 +2,8 @@
 
 I'm based in Florida. I like taking an idea about how a network could work and building it to see what happens. Lately, that means finding out what else DNS can carry.
 
+[**Portfolio & résumé**](https://crank-git.github.io/Crank-Git/) · How I build with coding agents, test local AI models, and write and tune Elastic detections at VigilAigent.
+
 ## Start here
 
 - [**Hydrascale**](https://github.com/Crank-Git/Hydrascale) ![Stars](https://img.shields.io/github/stars/Crank-Git/Hydrascale?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Runs multiple Tailscale tailnets at once on one Linux machine, with each in its own network namespace.
@@ -40,5 +42,5 @@ $ dig @127.0.0.1 -p 8053 +short TXT '2+3*4.calc.test'
 
 - [**ATAK-Map-Downloader**](https://github.com/Crank-Git/ATAK-Map-Downloader): downloads map tiles from 52 built-in sources into MBTiles, OSMDroid, or GeoPackage files for ATAK, from a CLI or a web UI.
 - [**MTFWBuilder**](https://github.com/Crank-Git/MTFWBuilder): a self-hosted web app that builds Meshtastic firmware with your config already in it.
-- [**issue-flow-codex**](https://github.com/Crank-Git/issue-flow-codex): a Codex CLI port of the issue-flow plugin.
+- [**issue-flow-codex**](https://github.com/Crank-Git/issue-flow-codex): I co-developed [issue-flow](https://github.com/Sniper7Kills-LLC/claude-plugins) with Sniper7Kills and ported it to Codex CLI.
 - [**simpletetris**](https://github.com/Crank-Git/simpletetris) and [**simplebubblebobble**](https://github.com/Crank-Git/simplebubblebobble): ad-free games for iPhone Safari.
