@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christian Crank — Applied AI &amp; Security Engineering</title>
+<meta name="description" content="Christian Crank co-developed issue-flow, builds security tools with coding agents, and evaluates local AI models. Explore his projects and detection engineering work at VigilAigent.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><script src="site.js"></script><link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast wrap"><a class="brand" href="#top" aria-label="Christian Crank, home"><img src="assets/mark.svg" alt="" width="32" height="32"><span>Crank<span class="brand-light"> / Field notes</span></span></a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="nav-cv" href="resume.html">Résumé <i class="arrow" aria-hidden="true"></i></a></nav><label class="theme-picker" hidden title="Color theme">
+  <span class="theme-symbol" aria-hidden="true"></span>
+  <select id="theme" aria-label="Color theme">
+    <option value="system">System</option><option value="dark">Dark</option><option value="light">Light</option>
+  </select>
+</label></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="name"><div class="intro">
+<h1 id="name">Christian<br><em>Crank<span>.</span></em></h1>
+<p class="role">Applied AI &amp; security engineering</p>
+<p class="lead">I co-developed issue-flow, the workflow I use to build software with coding agents. It’s how I built JA4+ and Hydrascale. In my local lab, I measure how compression changes a model’s predictions.</p>
+<div class="hero-actions"><a class="action" href="#work">Explore my AI work <i class="arrow down" aria-hidden="true"></i></a><a class="quiet-link" href="resume.html">Read résumé <i class="arrow" aria-hidden="true"></i></a></div>
+</div>
+<aside class="career-brief" aria-labelledby="career-brief-title">
+  <h2 id="career-brief-title"><span class="years">13<span>+</span></span> <em>years in security.</em></h2>
+  <ol class="milestones">
+    <li>
+      <a href="#vigilaigent">
+        <span class="milestone-heading"><span class="milestone-title">VigilAigent</span><span class="milestone-date">2025 – present</span></span>
+        <span class="milestone-copy">As a senior security engineer, I own <strong>Elastic detection rule development</strong> and tune alerts and logs for our team and our clients. I also help build custom integrations and ingestion pipelines.</span>
+        <span class="milestone-copy">I train three engineers on the platform and led AI-assisted development of a learning management system.</span>
+      </a>
+    </li>
+    <li>
+      <a href="#avertium">
+        <span class="milestone-heading"><span class="milestone-title">Avertium</span><span class="milestone-date">2018 – 2025</span></span>
+        <span class="milestone-copy">I went from deploying SIEM platforms to keeping them running, then writing detections for <strong>100+ client environments.</strong> I also supported incident response during client breaches.</span>
+      </a>
+    </li>
+    <li>
+      <a href="#early-career">
+        <span class="milestone-heading"><span class="milestone-title">Contracting</span></span>
+        <span class="milestone-copy">As a 3E Services subcontractor, I hardened servers for a federal client and built a medical coding translator. Independently, I built browser workflows for SEO clients.</span>
+      </a>
+    </li>
+  </ol>
+</aside>
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-title"><div class="section-head"><h2 id="work-title">Built with <em>AI.</em></h2><a class="quiet-link" href="https://github.com/Crank-Git?tab=repositories">All repositories <i class="arrow out" aria-hidden="true"></i></a></div>
+<div class="projects">
+<article><img class="project-art" src="assets/workflow.svg" width="440" height="180" alt=""><div class="project-copy"><p class="category">Coding-agent workflow</p><h3>issue-flow</h3><p>I co-developed the original issue-flow with Sniper7Kills and ported it to Codex CLI. It breaks a spec into issues and gives each coding agent its own Git worktree. CI tests the changes together, and a browser check verifies the deployment.</p><div class="sources"><a href="https://github.com/Sniper7Kills-LLC/claude-plugins">Upstream project <i class="arrow out" aria-hidden="true"></i></a><a href="https://github.com/Crank-Git/issue-flow-codex">Codex port <i class="arrow out" aria-hidden="true"></i></a></div></div></article>
+<article><img class="project-art" src="assets/fingerprinting.svg" width="440" height="180" alt=""><div class="project-copy"><p class="category">Network research</p><h3>JA4+ fingerprinting</h3><p>I built Python and Go tools that turn protocol details into comparable fingerprints. The Go library checks its results against FoxIO’s reference data and documents where they differ.</p><div class="sources"><a href="https://github.com/Crank-Git/ja4plus-go">Go library <i class="arrow out" aria-hidden="true"></i></a><a href="https://github.com/Crank-Git/ja4plus">Python library <i class="arrow out" aria-hidden="true"></i></a></div></div></article>
+<article><img class="project-art" src="assets/networks.svg" width="440" height="180" alt=""><div class="project-copy"><p class="category">Linux networking</p><h3>Hydrascale</h3><p>I wanted one Linux host to join several Tailscale networks at once. Hydrascale gives each network its own namespace, routes and firewall rules, with a local console to manage them.</p><div class="sources"><a href="https://github.com/Crank-Git/Hydrascale">Project on GitHub <i class="arrow out" aria-hidden="true"></i></a></div></div></article>
+</div></section>
+<section class="lab wrap" aria-labelledby="lab-title"><div><h2 id="lab-title">AI in <em>practice.</em></h2><p>I start with a spec and a way to test it. Claude Code and OpenAI Codex handle implementation tasks in separate worktrees. I review the changes and check the result against the behavior I asked for.</p></div>
+<div class="lab-notes"><div><h3>Checking an agent’s work</h3><p>For my Go fingerprinting library, I compare the fingerprints it produces with FoxIO’s reference data. I document mismatches so someone else can reproduce and inspect them.</p></div><div><h3>Testing models locally</h3><p>I use llama.cpp and KL divergence to measure how compression changes a model’s next-token predictions. I also run models in Ollama and compare the harnesses that steer coding agents.</p></div></div></section>
+<section class="career wrap" id="experience" aria-labelledby="career-title"><div class="section-head"><h2 id="career-title">Career <em>history.</em></h2><a class="quiet-link" href="resume.html">Full résumé <i class="arrow" aria-hidden="true"></i></a></div>
+<div class="timeline">
+<div id="vigilaigent"><p class="dates">Jan 2025 — Present</p><div><h3>VigilAigent</h3><h4>Senior Security Engineer</h4><p>I manage Elastic’s prebuilt rules and write custom detections in KQL, EQL and ES|QL. I work directly with clients to scope new rules, review alert quality and tune alerts and logs. I contribute to custom integrations and ingestion pipelines, and train three engineers in rule development, tuning and platform operations.</p><p>I also led R&amp;D on a learning management system, using generative AI during development.</p></div></div>
+<div id="avertium"><p class="dates">Aug 2018 — Jan 2025</p><div><h3>Avertium</h3><h4>Engineer → Senior Engineer → SRE → Detection Engineer</h4><p>I deployed SIEM platforms, automated their operation, then wrote and tuned detections across 100+ client environments and supported incident response during client breaches.</p></div></div>
+<div id="early-career"><p class="dates">Before Avertium</p><div>
+  <h3>Contracting &amp; security training</h3>
+  <h4>3E Services, LLC · Subcontractor</h4><p>I hardened server images for a federal client and built a translator for medical records systems using HL7 and FHIR.</p>
+  <h4>Independent contractor</h4><p>I built browser workflows for clients’ search engine optimization projects, routing browser traffic through proxy chains.</p>
+  <h4>TrainACE · Security Researcher / Engineer</h4><p>I built virtual labs, taught Certified Ethical Hacker classes and presented on security at colleges.</p>
+</div></div>
+<div class="career-origin"><p class="dates">Career start</p><p>I got my start in U.S. Navy cyber operations at Navy Information Operations Command Maryland.</p></div>
+</div></section>
+</main>
+<footer id="contact" tabindex="-1" aria-labelledby="contact-title"><div class="wrap foot"><div><p>Christian Crank · Florida</p><h2 id="contact-title">Get in <em>touch.</em></h2></div><div><a class="contact" href="mailto:Cr4nk@protonmail.com">Cr4nk@protonmail.com <i class="arrow out" aria-hidden="true"></i></a><a href="https://github.com/Crank-Git">GitHub / Crank-Git <i class="arrow out" aria-hidden="true"></i></a></div></div></footer>
+</body></html>
