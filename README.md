@@ -8,10 +8,10 @@ I'm a security engineer based in Florida. I build with AI coding agents and test
 
 - [**issue-flow**](https://github.com/Sniper7Kills-LLC/claude-plugins/tree/main/issue-flow)<br>I co-developed the original Claude Code plugin with Sniper7Kills. It turns a spec into issues and gives each coding agent its own Git worktree.
 - [**issue-flow-codex**](https://github.com/Crank-Git/issue-flow-codex)<br>I ported that workflow to Codex CLI. A coordinating agent assigns issues to workers, tracks their pull requests, and checks CI before merging.
-- [**Hydrascale**](https://github.com/Crank-Git/Hydrascale) ![Stars](https://img.shields.io/github/stars/Crank-Git/Hydrascale?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Runs multiple Tailscale tailnets at once on one Linux machine, with each in its own network namespace.
-- [**Stratum**](https://github.com/stratum-hq/Stratum) ![Stars](https://img.shields.io/github/stars/stratum-hq/Stratum?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Drop-in multi-tenancy for Node.js, with tenant hierarchy, config inheritance, permissions, audit, and GDPR in one library.
-- [**ja4plus-go**](https://github.com/Crank-Git/ja4plus-go) ![Stars](https://img.shields.io/github/stars/Crank-Git/ja4plus-go?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Independent Go library and CLI for JA4+ network fingerprinting.
-- [**ja4plus**](https://github.com/Crank-Git/ja4plus) ![Stars](https://img.shields.io/github/stars/Crank-Git/ja4plus?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>The same idea in Python, as a library and CLI.
+- [**Hydrascale**](https://github.com/Crank-Git/Hydrascale)<br>Runs multiple Tailscale tailnets at once on one Linux machine, with each in its own network namespace. ![Stars](https://img.shields.io/github/stars/Crank-Git/Hydrascale?style=flat&label=%E2%98%85&color=59636e&labelColor=59636e)
+- [**Stratum**](https://github.com/stratum-hq/Stratum)<br>Drop-in multi-tenancy for Node.js, with tenant hierarchy, config inheritance, permissions, audit, and GDPR in one library. ![Stars](https://img.shields.io/github/stars/stratum-hq/Stratum?style=flat&label=%E2%98%85&color=59636e&labelColor=59636e)
+- [**ja4plus-go**](https://github.com/Crank-Git/ja4plus-go)<br>Independent Go library and CLI for JA4+ network fingerprinting. ![Stars](https://img.shields.io/github/stars/Crank-Git/ja4plus-go?style=flat&label=%E2%98%85&color=59636e&labelColor=59636e)
+- [**ja4plus**](https://github.com/Crank-Git/ja4plus)<br>The same idea in Python, as a library and CLI. ![Stars](https://img.shields.io/github/stars/Crank-Git/ja4plus?style=flat&label=%E2%98%85&color=59636e&labelColor=59636e)
 
 ## Things over port 53
 
