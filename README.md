@@ -1,11 +1,13 @@
 <img src="assets/banner.svg" alt="A terminal running dig for Crank's TXT record, which answers: conceptual thinker, not a developer by trade." width="100%">
 
-I'm based in Florida. I like taking an idea about how a network could work and building it to see what happens. Lately, that means finding out what else DNS can carry.
+I'm a security engineer based in Florida. I build with AI coding agents and test models locally. I used issue-flow to build Hydrascale and JA4+, two of my networking projects.
 
 [**Portfolio & résumé**](https://crank-git.github.io/Crank-Git/) · How I build with coding agents, test local AI models, and write and tune Elastic detections at VigilAigent.
 
 ## Start here
 
+- [**issue-flow**](https://github.com/Sniper7Kills-LLC/claude-plugins/tree/main/issue-flow)<br>I co-developed the original Claude Code plugin with Sniper7Kills. It turns a spec into issues and gives each coding agent its own Git worktree.
+- [**issue-flow-codex**](https://github.com/Crank-Git/issue-flow-codex)<br>I ported that workflow to Codex CLI. A coordinating agent assigns issues to workers, tracks their pull requests, and checks CI before merging.
 - [**Hydrascale**](https://github.com/Crank-Git/Hydrascale) ![Stars](https://img.shields.io/github/stars/Crank-Git/Hydrascale?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Runs multiple Tailscale tailnets at once on one Linux machine, with each in its own network namespace.
 - [**Stratum**](https://github.com/stratum-hq/Stratum) ![Stars](https://img.shields.io/github/stars/stratum-hq/Stratum?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Drop-in multi-tenancy for Node.js, with tenant hierarchy, config inheritance, permissions, audit, and GDPR in one library.
 - [**ja4plus-go**](https://github.com/Crank-Git/ja4plus-go) ![Stars](https://img.shields.io/github/stars/Crank-Git/ja4plus-go?style=flat&label=%E2%98%85&color=7ee787&labelColor=0d1117)<br>Independent Go library and CLI for JA4+ network fingerprinting.
@@ -42,5 +44,4 @@ $ dig @127.0.0.1 -p 8053 +short TXT '2+3*4.calc.test'
 
 - [**ATAK-Map-Downloader**](https://github.com/Crank-Git/ATAK-Map-Downloader): downloads map tiles from 52 built-in sources into MBTiles, OSMDroid, or GeoPackage files for ATAK, from a CLI or a web UI.
 - [**MTFWBuilder**](https://github.com/Crank-Git/MTFWBuilder): a self-hosted web app that builds Meshtastic firmware with your config already in it.
-- [**issue-flow-codex**](https://github.com/Crank-Git/issue-flow-codex): I co-developed [issue-flow](https://github.com/Sniper7Kills-LLC/claude-plugins) with Sniper7Kills and ported it to Codex CLI.
 - [**simpletetris**](https://github.com/Crank-Git/simpletetris) and [**simplebubblebobble**](https://github.com/Crank-Git/simplebubblebobble): ad-free games for iPhone Safari.
